@@ -19,6 +19,16 @@ export default function SignInPage() {
         <Suspense>
           <SignInForm />
         </Suspense>
+
+        <div className="text-center">
+          <a
+            href="/auth/recover"
+            className="text-xs tracking-widest uppercase transition-colors"
+            style={{ color: "#4a6b4a" }}
+          >
+            Forgot access? →
+          </a>
+        </div>
       </div>
     </div>
   );
