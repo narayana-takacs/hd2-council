@@ -6,7 +6,7 @@
  *
  * Creates:
  *   - Community org (hd2-community-1)
- *   - Admin person (narayana.takacs@gmail.com) + session → .admin-state.json
+ *   - Admin person (ctakacs@gmail.com) + session → .admin-state.json
  *   - Citizen person + session → .citizen-state.json
  *   - Fresh test cycle in "pending" status
  *   - One pre-approved issue with 5 seed votes (qualifies for petition)
@@ -25,7 +25,7 @@ const DB_URL        = "postgresql://platform:platform@localhost:5433/platform_te
 const ADMIN_STATE   = path.resolve(process.cwd(), ".admin-state.json");
 const CITIZEN_STATE = path.resolve(process.cwd(), ".citizen-state.json");
 const SESSION_COOKIE   = "hd2_session";
-const ADMIN_EMAIL      = "narayana.takacs@gmail.com";
+const ADMIN_EMAIL      = "ctakacs@gmail.com";
 const CITIZEN_EMAIL    = "e2e-citizen@test.local";
 const COMMUNITY_ORG_ID = "hd2-community-1";
 export const E2E_CYCLE_ID = "hd2-e2e-cycle";

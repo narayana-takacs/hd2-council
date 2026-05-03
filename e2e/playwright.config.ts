@@ -29,7 +29,7 @@ export default defineConfig({
       DATABASE_URL: "postgresql://platform:platform@localhost:5433/platform_test",
       APP_URL: `http://localhost:${TEST_PORT}`,
       NODE_ENV: "test",
-      ADMIN_EMAIL: "narayana.takacs@gmail.com",
+      ADMIN_EMAIL: "ctakacs@gmail.com",
       NEXT_PUBLIC_APP_URL: `http://localhost:${TEST_PORT}`,
       // No Resend key — magic links print to stdout in test
     },
