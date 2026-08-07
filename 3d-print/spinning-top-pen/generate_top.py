@@ -57,14 +57,14 @@ class Params:
                               # so crest dia = pen_d - 0.25: a light press fit
     seat_drop: float = 1.5    # seat hole dia = pen_d - seat_drop
     seat_z: float = 2.0       # height of the seating edge above the base
-    hub_len: float = 40.0     # overall height of the hub
+    hub_len: float = 32.0     # overall height of the hub
     hub_wall: float = 3.2     # wall thickness around the bore
     lead_in: float = 1.5      # radial flare of the funnel at the bore mouth
 
     # --- flywheel -------------------------------------------------------
-    disc_od: float = 56.0     # outside diameter of the rim
-    rim_width: float = 4.0    # radial thickness of the heavy rim
-    web_t: float = 2.6        # thickness of the 45 deg web joining hub to rim
+    disc_od: float = 100.0    # outside diameter of the rim
+    rim_width: float = 5.5    # radial thickness of the heavy rim
+    web_t: float = 2.0        # thickness of the 45 deg web joining hub to rim
     n_flutes: int = 24        # scallops around the rim
     flute_h: float = 0.6
 
